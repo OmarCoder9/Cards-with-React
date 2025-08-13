@@ -12,7 +12,7 @@ function Card({ item }) {
         alt={card.title || "Card image"}
       />
       <p className="text-xl font-bold text-gray-800 mb-2">{card.title}</p>
-      <p className="text-gray-600 mb-4">{card.description}</p>
+      <p className="text-gray-600 mb-4">{card.imgSrc === "1.png" ? "this is picture one" : "this is picture two"}</p>
     </div>
   );
 }

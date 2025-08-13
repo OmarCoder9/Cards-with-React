@@ -2,7 +2,7 @@ import Card from "./Card";
 
 const cardsData = [
   {
-    imgSrc: "Screenshot 2025-08-12 113148.png",
+    imgSrc: "1.png",
     title: "Working office",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio quae, quod ipsa laborum corrupti hic!",
@@ -14,7 +14,7 @@ const cardsData = [
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio quae, quod ipsa laborum corrupti hic!",
   },
   {
-    imgSrc: "Screenshot 2025-08-12 113148.png",
+    imgSrc: "1.png",
     title: "Working office",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio quae, quod ipsa laborum corrupti hic!",
@@ -26,7 +26,7 @@ const cardsData = [
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio quae, quod ipsa laborum corrupti hic!",
   },
   {
-    imgSrc: "Screenshot 2025-08-12 113148.png",
+    imgSrc: "1.png",
     title: "Working office",
     description:
       "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio quae, quod ipsa laborum corrupti hic!",
